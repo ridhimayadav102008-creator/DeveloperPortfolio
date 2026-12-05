@@ -1,0 +1,30 @@
+======================================
+SYSTEM INFORMATION REPORT
+Author: Ridhima Yadav
+Roll Number: To be updated
+Date: Sat Dec  5 18:00:41 IST 2026
+======================================
+
+CPU INFORMATION:
+
+Name                                 NumberOfCores
+----                                 -------------
+13th Gen Intel(R) Core(TM) i5-13420H             8
+
+
+
+MEMORY INFORMATION:
+
+TotalVisibleMemorySize FreePhysicalMemory
+---------------------- ------------------
+              16429944            6867280
+
+
+
+TOP 3 PROCESSES BY CPU USAGE:
+     2143    1885    2143      20096  pty0      197609 18:00:41 /usr/bin/bash
+     2147    2143    2143      18440  pty0      197609 18:00:43 /usr/bin/ps
+     2148    2143    2143      24832  pty0      197609 18:00:43 /usr/bin/bash
+     1885    1884    1885      20016  pty0      197609 17:21:37 /usr/bin/bash
+
+Report generated successfully.
