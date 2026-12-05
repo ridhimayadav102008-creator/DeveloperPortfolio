@@ -1,0 +1,57 @@
+total 19509
+drwxr-xr-x 1 ridhi 197609        0 Dec  5 17:36 ./
+drwxr-xr-x 1 ridhi 197609        0 Sep 15 21:07 ../
+drwxr-xr-x 1 ridhi 197609        0 Nov 23 11:06 .arduinoIDE/
+-rw-r--r-- 1 ridhi 197609      131 Dec  5 01:29 .bash_history
+drwxr-xr-x 1 ridhi 197609        0 Dec  4 21:23 .copilot/
+-rw-r--r-- 1 ridhi 197609       96 Dec  5 17:27 .gitconfig
+-rw-r--r-- 1 ridhi 197609       26 Nov 21 22:46 .lesshst
+-rw-r--r-- 1 ridhi 197609       15 Sep 17 21:24 .python_history
+-rw-r--r-- 1 ridhi 197609      950 Nov 21 22:11 .viminfo
+drwxr-xr-x 1 ridhi 197609        0 Nov 21 12:23 .vscode/
+drwxr-xr-x 1 ridhi 197609        0 Sep 16 20:03 .vscode-shared/
+drwxr-xr-x 1 ridhi 197609        0 Sep 15 12:43 AppData/
+lrwxrwxrwx 1 ridhi 197609       30 Sep 15 12:43 Application Data -> /c/Users/ridhi/AppData/Roaming/
+drwxr-xr-x 1 ridhi 197609        0 Sep 15 12:43 Contacts/
+lrwxrwxrwx 1 ridhi 197609       58 Sep 15 12:43 Cookies -> /c/Users/ridhi/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 ridhi 197609        0 Dec  5 17:39 DeveloperPortfolio/
+drwxr-xr-x 1 ridhi 197609        0 Nov  4 05:18 Documents/
+drwxr-xr-x 1 ridhi 197609        0 Dec  5 15:36 Downloads/
+drwxr-xr-x 1 ridhi 197609        0 Sep 15 12:43 Favorites/
+drwxr-xr-x 1 ridhi 197609        0 Sep 15 12:43 Links/
+lrwxrwxrwx 1 ridhi 197609       28 Sep 15 12:43 Local Settings -> /c/Users/ridhi/AppData/Local/
+drwxr-xr-x 1 ridhi 197609        0 Sep 15 12:43 Music/
+lrwxrwxrwx 1 ridhi 197609       24 Sep 15 12:43 My Documents -> /c/Users/ridhi/Documents/
+-rw-r--r-- 1 ridhi 197609 12845056 Dec  5 01:29 NTUSER.DAT
+-rw-r--r-- 1 ridhi 197609    65536 Sep 16 22:17 NTUSER.DAT{b87ac29f-410c-11f1-94aa-94974f13de2a}.TM.blf
+-rw-r--r-- 1 ridhi 197609   524288 Sep 16 22:17 NTUSER.DAT{b87ac29f-410c-11f1-94aa-94974f13de2a}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 ridhi 197609   524288 Sep 15 12:43 NTUSER.DAT{b87ac29f-410c-11f1-94aa-94974f13de2a}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 ridhi 197609       66 Sep 15 12:43 NetHood -> /c/Users/ridhi/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 ridhi 197609        0 Dec  5 16:39 OneDrive/
+drwxr-xr-x 1 ridhi 197609        0 Nov 21 23:24 Postman/
+lrwxrwxrwx 1 ridhi 197609       66 Sep 15 12:43 PrintHood -> /c/Users/ridhi/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 ridhi 197609       55 Sep 15 12:43 Recent -> /c/Users/ridhi/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 ridhi 197609        0 Sep 15 12:43 Saved Games/
+drwxr-xr-x 1 ridhi 197609        0 Sep 15 20:54 Searches/
+lrwxrwxrwx 1 ridhi 197609       55 Sep 15 12:43 SendTo -> /c/Users/ridhi/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 ridhi 197609       59 Sep 15 12:43 Start Menu -> /c/Users/ridhi/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 ridhi 197609       58 Sep 15 12:43 Templates -> /c/Users/ridhi/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 ridhi 197609        0 Sep 16 22:47 Videos/
+-rw-r--r-- 1 ridhi 197609    31913 Sep 15 21:24 battery-report.html
+drwxr-xr-x 1 ridhi 197609        0 Nov 21 13:26 cse103_lab/
+drwxr-xr-x 1 ridhi 197609        0 Dec  2 22:37 developer-portfolio/
+-rw-r--r-- 1 ridhi 197609  2621440 Sep 15 12:43 ntuser.dat.LOG1
+-rw-r--r-- 1 ridhi 197609  3244032 Sep 15 12:43 ntuser.dat.LOG2
+-rw-r--r-- 1 ridhi 197609       20 Sep 15 12:43 ntuser.ini
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1884       1    1884      13816  ?         197609 17:21:37 /usr/bin/mintty
+     1885    1884    1885      20016  pty0      197609 17:21:37 /usr/bin/bash
+     2030    1885    2030      13656  pty0      197609 17:46:36 /usr/bin/ps
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  475G  110G  365G  24% /
+
+TotalVisibleMemorySize FreePhysicalMemory
+---------------------- ------------------
+              16429944            6649608
+
+
